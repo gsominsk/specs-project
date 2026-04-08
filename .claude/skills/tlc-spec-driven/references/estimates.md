@@ -41,18 +41,26 @@ Carry this rate into all estimate calculations. Never hardcode a rate — always
 - Cost = hours × rate + Claude API cost (see below)
 
 ### Claude API cost estimation
-Approximate based on project complexity. Use these rough brackets:
 
-| Project size | Typical API cost |
-|---|---|
-| Small (< 40h manual) | ~$5–$20 |
-| Medium (40–120h manual) | ~$20–$60 |
-| Large (120–300h manual) | ~$60–$150 |
-| Very large (300h+ manual) | ~$150–$400 |
+Use a flat daily rate based on real-world usage observation:
 
-Always label as "~$XX (approximate)" — never present as exact.
+**$100/day of active AI-assisted development** (Claude Opus 4.6)
 
-Pricing basis: Claude Opus 4.6 at $15/1M input tokens, $75/1M output tokens (verify current pricing at anthropic.com/pricing).
+This translates to **$12.5/hour** of AI-assisted work.
+
+Formula: `AI hours / 8 × $100` = Claude API cost
+
+| AI hours | Days | Claude API cost |
+|---|---|---|
+| ~16h | ~2 days | ~$200 |
+| ~40h | ~5 days | ~$500 |
+| ~72h | ~9 days | ~$900 |
+| ~120h | ~15 days | ~$1,500 |
+| ~200h | ~25 days | ~$2,500 |
+
+Always label as "~$XXX (approximate)" — never present as exact.
+
+Do NOT use token-count math for estimates — real session costs include context reloading, long conversations, and iterative prompting which makes per-token estimates unreliable.
 
 ## Output format
 

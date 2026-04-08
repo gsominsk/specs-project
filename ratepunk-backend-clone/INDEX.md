@@ -46,8 +46,8 @@ Price aggregation backends are notoriously underestimated. Between provider API 
 |---|---|---|
 | **Time** | 142h (~17.5 days) | ~72h (~9 days) |
 | **Dev cost** | $4,970 | $2,520 |
-| **Claude API** | — | ~$40 |
-| **Total** | **$4,970** | **~$2,560** |
+| **Claude API** | — | ~$900 |
+| **Total** | **$4,970** | **~$3,420** |
 
 ### Full Scope (MVP + Post-MVP)
 
@@ -55,11 +55,12 @@ Price aggregation backends are notoriously underestimated. Between provider API 
 |---|---|---|
 | **Time** | 234h (~29.5 days) | ~120h (~15 days) |
 | **Dev cost** | $8,190 | $4,200 |
-| **Claude API** | — | ~$80 |
-| **Total** | **$8,190** | **~$4,280** |
+| **Claude API** | — | ~$1,500 |
+| **Total** | **$8,190** | **~$5,700** |
 
 > AI estimates reflect real clock-time working with Claude — not padded to 8h/day.
-> Claude API cost is approximate. Dev rate: $35/h — adjust to your market.
+> Claude API cost based on ~$100/day of active AI-assisted work (real-world observation).
+> Dev rate: $35/h — adjust to your market.
 
 ## Spec
 

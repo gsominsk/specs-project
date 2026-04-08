@@ -52,7 +52,7 @@ Every project has two side-by-side estimates:
 
 | Project | What it is | Manual | With AI |
 |---|---|---|---|
-| [ratepunk-backend-clone](./ratepunk-backend-clone/) | Backend for a travel price aggregation platform — JWT auth, external API integration, search, favourites | 142h / $4,970 | ~72h / ~$2,560 |
+| [ratepunk-backend-clone](./ratepunk-backend-clone/) | Backend for a travel price aggregation platform — JWT auth, external API integration, search, favourites | 142h / $4,970 | ~72h / ~$3,420 |
 
 ---
 

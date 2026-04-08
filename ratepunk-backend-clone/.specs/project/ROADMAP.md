@@ -101,9 +101,9 @@
 |---|---|---|
 | **Effort** | 142h / 17.5 days | ~72h / ~9 days |
 | **Dev cost** ($35/h) | $4,970 | $2,520 |
-| **Claude API cost** | — | ~$40 |
-| **Total** | **$4,970** | **~$2,560** |
-| **AI efficiency** | baseline | ~2x faster, ~48% cheaper |
+| **Claude API cost** | — | ~$900 |
+| **Total** | **$4,970** | **~$3,420** |
+| **AI efficiency** | baseline | ~2x faster, ~31% cheaper |
 
 ### Full Scope (MVP + Post-MVP)
 
@@ -111,11 +111,11 @@
 |---|---|---|
 | **Effort** | 234h / 29.5 days | ~120h / ~15 days |
 | **Dev cost** ($35/h) | $8,190 | $4,200 |
-| **Claude API cost** | — | ~$80 |
-| **Total** | **$8,190** | **~$4,280** |
-| **AI efficiency** | baseline | ~2x faster, ~48% cheaper |
+| **Claude API cost** | — | ~$1,500 |
+| **Total** | **$8,190** | **~$5,700** |
+| **AI efficiency** | baseline | ~2x faster, ~30% cheaper |
 
 > - 1 working day = 8h
 > - AI estimates reflect real clock-time with Claude (faster than manual)
-> - Claude API cost is approximate based on typical session token usage
+> - Claude API cost ~$100/day of active AI-assisted work (real-world observation)
 > - Dev rate: $35/h (adjust to your market)
