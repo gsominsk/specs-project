@@ -154,6 +154,22 @@ interface AnotherModel {
 
 ---
 
+## Production Concerns (include when feature touches auth, data, infra, or external integrations)
+
+**Architecture pattern:** [Layered / Hexagonal / Event-driven / CQRS — with one-line rationale]
+
+**Security:** [Auth model for this feature, input validation layers, data exposure risks]
+
+**Logging:** [What gets logged, correlation ID propagation, fields explicitly excluded (PII, secrets)]
+
+**Scalability constraint:** [Stateless? Async needed? Cache invalidation strategy?]
+
+**Infrastructure touch points:** [nginx config change? New env var? Migration needed?]
+
+*See [production-readiness.md](production-readiness.md) for full checklists.*
+
+---
+
 ## Tips
 
 - **Load context first** — If context.md exists, decisions there are locked

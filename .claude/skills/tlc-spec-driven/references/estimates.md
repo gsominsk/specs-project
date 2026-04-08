@@ -8,7 +8,7 @@ Produce two side-by-side estimates for every project:
 1. **Manual** — fully human, no AI tools
 2. **With AI** — developer working with Claude Opus 4.6 (1M context)
 
-Both are shown in ROADMAP.md and surfaced in INDEX.md for GitHub visitors.
+Both are shown in ROADMAP.md and surfaced in README.md for GitHub visitors.
 
 ## Inputs Required
 
@@ -87,7 +87,7 @@ Include a short notes block:
 ## Where estimates appear
 
 1. **ROADMAP.md** — `## Estimates` section at the bottom (see roadmap.md)
-2. **INDEX.md** — `## Cost & Time Estimates` section (see index-guide.md)
+2. **README.md** — `## Cost & Time Estimates` section (see readme-guide.md)
 
 ## Estimate breakdown (internal working, not shown to user)
 

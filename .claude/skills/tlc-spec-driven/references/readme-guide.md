@@ -1,10 +1,10 @@
-# INDEX.md Guide
+# README.md Guide
 
-**Trigger:** "Create index", "Generate INDEX.md", or automatically at end of "Initialize project"
+**Trigger:** "Create index", "Generate README.md", or automatically at end of "Initialize project"
 
 ## Purpose
 
-INDEX.md is the human-readable entry point for GitHub visitors. It sits at the root of the project folder (next to the `.txt` idea file) and gives anyone browsing the repo an instant understanding of:
+README.md is the human-readable entry point for GitHub visitors. It sits at the root of the project folder (next to the `.txt` idea file) and gives anyone browsing the repo an instant understanding of:
 - What this project is
 - Why it exists
 - What it would take to build it (time + cost)
@@ -14,10 +14,10 @@ It is NOT a technical spec — it is a public-facing summary written for develop
 
 ## When to generate
 
-Generate INDEX.md immediately after ROADMAP.md is complete (estimates must exist first).
-Update INDEX.md if ROADMAP.md estimates change significantly.
+Generate README.md immediately after ROADMAP.md is complete (estimates must exist first).
+Update README.md if ROADMAP.md estimates change significantly.
 
-## Output: <project-name>/INDEX.md
+## Output: <project-name>/README.md
 
 ```markdown
 # [Project Name]
@@ -90,4 +90,4 @@ Full specification lives in [`.specs/`](.specs/) — PROJECT.md, ROADMAP.md, fea
 - **One sentence = one idea.** Short paragraphs.
 - **Estimates first, details second.** The estimates table is the most valuable thing on the page for GitHub visitors — keep it prominent.
 - **Link to .specs/** at the bottom — visitors who want to go deeper know where to look.
-- **Keep it under 400 lines.** INDEX.md is a summary, not a copy of the spec.
+- **Keep it under 400 lines.** README.md is a summary, not a copy of the spec.

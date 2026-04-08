@@ -125,7 +125,33 @@ Fix tasks follow the same format as regular tasks and can be executed with the i
 
 **Guardrail:** Maximum 3 diagnostic iterations per issue. If root cause isn't found after 3 attempts, flag for human investigation.
 
-### 8. Report
+### 8. Production Smoke Test (if feature is deploy-ready)
+
+Run only when the spec's **Manual verification required** field is Yes, or when this is the final feature before a production deploy.
+
+Present the checklist to the user one item at a time — same protocol as Interactive UAT:
+
+```
+Smoke Test [N]: [Check description]
+→ Pass / Fail / N/A?
+```
+
+Standard checklist (adapt to project — remove items that don't apply):
+
+```
+□ Critical happy path works end-to-end in staging/prod environment
+□ Auth flow: login, session persistence, logout
+□ HTTPS enforced — HTTP redirects, no mixed content
+□ Error states show user-friendly messages (no stack traces exposed)
+□ Logs: no unexpected ERRORs under normal use; correlation IDs present
+□ Rate limiting active on sensitive endpoints
+□ No sensitive data in API responses or browser network tab (PII, tokens, secrets)
+□ Background jobs / queues processing normally
+```
+
+Issues found here follow the same fix plan flow as Interactive UAT (step 7).
+
+### 9. Report
 
 ---
 

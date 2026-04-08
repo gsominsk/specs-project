@@ -1,6 +1,6 @@
 ---
 name: tlc-spec-driven-with-estim
-description: Project and feature planning with 4 adaptive phases - Specify, Design, Tasks, Execute. Auto-sizes depth by complexity. Creates atomic tasks with verification criteria, atomic git commits, requirement traceability, and persistent memory across sessions. Also generates INDEX.md (human-readable project overview for GitHub) and cost/time estimates — manual vs AI-assisted (Claude Opus 4.6). Stack-agnostic. Use when (1) Starting new projects (initialize vision, goals, roadmap), (2) Working with existing codebases (map stack, architecture, conventions), (3) Planning features (requirements, design, task breakdown), (4) Implementing with verification and atomic commits, (5) Quick ad-hoc tasks (bug fixes, config changes), (6) Tracking decisions/blockers/deferred ideas across sessions, (7) Pausing/resuming work. Triggers on "initialize project", "map codebase", "specify feature", "discuss feature", "design", "tasks", "implement", "validate", "verify work", "UAT", "quick fix", "quick task", "pause work", "resume work". Do NOT use for architecture decomposition analysis (use architecture skills) or technical design docs (use create-technical-design-doc).
+description: Project and feature planning with 4 adaptive phases - Specify, Design, Tasks, Execute. Auto-sizes depth by complexity. Creates atomic tasks with verification criteria, atomic git commits, requirement traceability, and persistent memory across sessions. Also generates README.md (human-readable project overview for GitHub) and cost/time estimates — manual vs AI-assisted (Claude Opus 4.6). Stack-agnostic. Use when (1) Starting new projects (initialize vision, goals, roadmap), (2) Working with existing codebases (map stack, architecture, conventions), (3) Planning features (requirements, design, task breakdown), (4) Implementing with verification and atomic commits, (5) Quick ad-hoc tasks (bug fixes, config changes), (6) Tracking decisions/blockers/deferred ideas across sessions, (7) Pausing/resuming work. Triggers on "initialize project", "map codebase", "specify feature", "discuss feature", "design", "tasks", "implement", "validate", "verify work", "UAT", "quick fix", "quick task", "pause work", "resume work". Do NOT use for architecture decomposition analysis (use architecture skills) or technical design docs (use create-technical-design-doc).
 license: CC-BY-4.0
 metadata:
   author: Felipe Rodrigues - github.com/felipfr (extended by github.com/sominskijgeorgij)
@@ -47,7 +47,7 @@ Plan and implement projects with precision. Granular tasks. Clear dependencies. 
 ```
 <project-name>/
 ├── <project-name>.txt  # Original idea description (source of truth)
-├── INDEX.md            # Human-readable overview for GitHub visitors (see references/index-guide.md)
+├── README.md            # Human-readable overview for GitHub visitors (see references/readme-guide.md)
 └── .specs/
     ├── project/
     │   ├── PROJECT.md      # Vision & goals
@@ -77,13 +77,13 @@ Plan and implement projects with precision. Granular tasks. Clear dependencies. 
 
 **New project:**
 
-1. Initialize project → PROJECT.md + ROADMAP.md (with estimates) + INDEX.md
+1. Initialize project → PROJECT.md + ROADMAP.md (with estimates) + README.md
 2. For each feature → Specify → (Design) → (Tasks) → Execute (depth auto-sized)
 
 **Existing codebase:**
 
 1. Map codebase → 7 brownfield docs
-2. Initialize project → PROJECT.md + ROADMAP.md (with estimates) + INDEX.md
+2. Initialize project → PROJECT.md + ROADMAP.md (with estimates) + README.md
 3. For each feature → same adaptive workflow
 
 **Quick mode:** Describe → Implement → Verify → Commit (for ≤3 files, one-sentence scope)
@@ -162,9 +162,10 @@ The orchestrating agent uses this to update tasks.md status, traceability, and d
 | Initialize project, setup project | [project-init.md](references/project-init.md) |
 | Create roadmap, plan features | [roadmap.md](references/roadmap.md) |
 | Generate estimates, estimate project | [estimates.md](references/estimates.md) |
-| Create index, generate INDEX.md | [index-guide.md](references/index-guide.md) |
+| Create README, generate README.md | [readme-guide.md](references/readme-guide.md) |
 | Map codebase, analyze existing code | [brownfield-mapping.md](references/brownfield-mapping.md) |
 | Document concerns, find tech debt, what's risky | [concerns.md](references/concerns.md) |
+| Infrastructure, security, logging, scaling, deploy | [production-readiness.md](references/production-readiness.md) |
 | Record decision, log blocker, add todo | [state-management.md](references/state-management.md) |
 | Pause work, end session | [session-handoff.md](references/session-handoff.md) |
 | Resume work, continue | [session-handoff.md](references/session-handoff.md) |

@@ -28,12 +28,14 @@ Price aggregation backends are notoriously underestimated. Between provider API 
 - **Price aggregation** — adapter pattern for ≥1 external travel/hotel API, Redis TTL cache
 - **Search + filters** — by destination, dates, price range, rating; pagination + sorting
 - **Favourites** — authenticated CRUD wishlist per user
+- **Infrastructure** — nginx (TLS, security headers, rate limiting on auth), Docker, GitHub Actions CI
+- **Observability** — structured JSON logging with correlation ID, no PII in logs
 
 ## Roadmap after MVP
 
 | Phase | What it adds |
 |---|---|
-| Post-MVP | Event queues (RabbitMQ/Kafka), admin panel API, Stripe payments |
+| Post-MVP | Event queues (RabbitMQ/Kafka), admin panel API, Stripe payments, OWASP audit |
 | Future | Price alerts, ML-based price prediction, multi-currency |
 
 ## Cost & Time Estimates
@@ -44,19 +46,19 @@ Price aggregation backends are notoriously underestimated. Between provider API 
 
 | | Manual | With AI |
 |---|---|---|
-| **Time** | 142h (~17.5 days) | ~72h (~9 days) |
-| **Dev cost** | $4,970 | $2,520 |
-| **Claude API** | — | ~$900 |
-| **Total** | **$4,970** | **~$3,420** |
+| **Time** | 142h (~18 days) | ~68h (~8.5 days) |
+| **Dev cost** | $4,970 | $2,380 |
+| **Claude API** | — | ~$850 |
+| **Total** | **$4,970** | **~$3,230** |
 
 ### Full Scope (MVP + Post-MVP)
 
 | | Manual | With AI |
 |---|---|---|
-| **Time** | 234h (~29.5 days) | ~120h (~15 days) |
-| **Dev cost** | $8,190 | $4,200 |
-| **Claude API** | — | ~$1,500 |
-| **Total** | **$8,190** | **~$5,700** |
+| **Time** | 234h (~29 days) | ~118h (~15 days) |
+| **Dev cost** | $8,190 | $4,130 |
+| **Claude API** | — | ~$1,475 |
+| **Total** | **$8,190** | **~$5,605** |
 
 > AI estimates reflect real clock-time working with Claude — not padded to 8h/day.
 > Claude API cost based on ~$100/day of active AI-assisted work (real-world observation).

@@ -40,12 +40,16 @@
 - GET /favourites — list for authenticated user
 - Tied to user session (JWT required)
 
-**Infrastructure** — PLANNED
+**Infrastructure & Security** — PLANNED
 
 - Docker + docker-compose (app + postgres + redis)
-- Environment config via `.env`
-- Unit tests per module
-- e2e tests for auth and search flows
+- nginx reverse proxy: TLS (Let's Encrypt), security headers (HSTS, X-Frame-Options, CSP), rate limiting on `/auth/*` endpoints
+- Environment config via `.env` (no secrets in code or config files)
+- Structured JSON logging with correlation ID; no PII in log output
+- Rate limiting on auth endpoints (per-IP, Redis-backed) — MVP requirement, not deferred
+- Input validation on all endpoints (class-validator); deny by default on auth guards
+- GitHub Actions CI: lint + test gate on PR
+- Unit tests per module; e2e tests for auth and search flows
 
 ---
 
@@ -76,10 +80,11 @@
 - Event tracking for search/click/book actions
 - Integration with third-party analytics platform
 
-**Rate Limiting & Security Hardening** — PLANNED
+**Security Hardening (Post-MVP)** — PLANNED
 
-- Per-user and per-IP rate limiting (Redis-backed)
-- Input sanitization, OWASP basics
+- OWASP audit pass (injection, broken auth, data exposure, misconfiguration)
+- Per-user rate limiting on search/favourites endpoints (MVP covers auth only)
+- Dependency vulnerability audit (`npm audit`), block on critical CVEs in CI
 
 ---
 
@@ -95,25 +100,27 @@
 
 > Methodology: [estimates.md](../references/estimates.md) (in skill references)
 
-### MVP (~4 core modules + infra)
+### MVP (~5 modules + infra/security/CI)
+
+Scope now includes: auth, aggregation, search, favourites + nginx/TLS, rate limiting (auth endpoints), structured logging, GitHub Actions CI.
 
 | | Manual | With AI (Claude Opus 4.6) |
 |---|---|---|
-| **Effort** | 142h / 17.5 days | ~72h / ~9 days |
-| **Dev cost** ($35/h) | $4,970 | $2,520 |
-| **Claude API cost** | — | ~$900 |
-| **Total** | **$4,970** | **~$3,420** |
-| **AI efficiency** | baseline | ~2x faster, ~31% cheaper |
+| **Effort** | 142h / ~18 days | ~68h / ~8.5 days |
+| **Dev cost** ($35/h) | $4,970 | $2,380 |
+| **Claude API cost** | — | ~$850 |
+| **Total** | **$4,970** | **~$3,230** |
+| **AI efficiency** | baseline | ~2x faster, ~35% cheaper |
 
 ### Full Scope (MVP + Post-MVP)
 
 | | Manual | With AI (Claude Opus 4.6) |
 |---|---|---|
-| **Effort** | 234h / 29.5 days | ~120h / ~15 days |
-| **Dev cost** ($35/h) | $8,190 | $4,200 |
-| **Claude API cost** | — | ~$1,500 |
-| **Total** | **$8,190** | **~$5,700** |
-| **AI efficiency** | baseline | ~2x faster, ~30% cheaper |
+| **Effort** | 234h / ~29 days | ~118h / ~15 days |
+| **Dev cost** ($35/h) | $8,190 | $4,130 |
+| **Claude API cost** | — | ~$1,475 |
+| **Total** | **$8,190** | **~$5,605** |
+| **AI efficiency** | baseline | ~2x faster, ~32% cheaper |
 
 > - 1 working day = 8h
 > - AI estimates reflect real clock-time with Claude (faster than manual)

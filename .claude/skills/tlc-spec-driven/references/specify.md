@@ -117,6 +117,22 @@ Explicitly excluded. Documented to prevent scope creep.
 
 ---
 
+## Non-Functional Requirements
+
+*Include only what is constrained for this feature. Omit sections with no constraints.*
+
+**Performance:** [e.g., "p95 response < 200ms under 1k concurrent users" — or N/A]
+
+**Security:** [e.g., "endpoint requires authenticated session", "input sanitized before DB write", "no PII in logs" — or N/A]
+
+**Scalability:** [e.g., "stateless — no local file/session state", "async via queue if > 5s operation" — or N/A]
+
+**Logging:** [e.g., "all errors logged with correlation ID and user_id", "no sensitive fields in log output" — or N/A]
+
+**Manual verification required:** [Yes / No — if Yes, describe what human must verify before sign-off]
+
+---
+
 ## Requirement Traceability
 
 Each requirement gets a unique ID for tracking across design, tasks, and validation.
